@@ -1,0 +1,54 @@
+---
+title: Automatic Test Generation
+summary: Test-generation workflows that assemble balanced assessments from concept, difficulty, syllabus, and learning-goal constraints.
+techniques: Constraint Optimization, Content Selection, Difficulty Balancing, Learning Analytics
+stack: Python, PySpark, MongoDB, FastAPI, PostgreSQL
+---
+
+## One-line summary
+
+An automatic test generation system that creates balanced assessments using syllabus coverage, difficulty, concept distribution, and student readiness.
+
+## Problem
+
+Manual test creation is slow and inconsistent. Students need tests that are aligned to their syllabus, goal, difficulty level, and learning gaps.
+
+## Business/Product Context
+
+Automated test generation supports practice, diagnostics, exam prep, smart reports, and personalized learning at scale.
+
+## My Role
+
+Worked on selection logic, metadata quality, scoring features, constraints, evaluation criteria, and production workflows around generated tests.
+
+## System Architecture
+
+The system filters eligible questions, applies constraints for concept coverage and difficulty, optimizes the question mix, validates duplicates and exposure, and generates a test blueprint with explainable metadata.
+
+## Data Used
+
+Inputs include question banks, concept tags, difficulty labels, historical solve rates, student goals, syllabus mappings, test templates, and performance analytics.
+
+## ML/AI Approach
+
+The approach combines rule-based constraints, optimization, empirical difficulty modeling, score prediction features, and feedback loops from test outcomes.
+
+## Engineering Implementation
+
+Pipelines maintain question metadata and difficulty signals, while backend services generate test blueprints and persist selected items for analytics and reporting.
+
+## Challenges
+
+The main challenges include incomplete metadata, duplicate questions, stale difficulty estimates, balancing coverage with personalization, and guaranteeing a coherent test under tight constraints.
+
+## Impact
+
+Automatic test generation helps scale personalized assessment and gives students more relevant practice without requiring manual curation for every scenario.
+
+## What I Would Improve Today
+
+I would add LLM-assisted metadata QA, automatic blueprint validation, richer exposure controls, and human-in-the-loop authoring views.
+
+## Related Skills
+
+Automatic test generation, optimization, content metadata, score prediction, rank prediction, MongoDB, PostgreSQL, FastAPI, and learning analytics.

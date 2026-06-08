@@ -1,0 +1,48 @@
+---
+title: Adaptive Practice Engine
+summary: A recommendation engine for selecting the next practice item from mastery, difficulty, and learning-goal signals.
+---
+
+## Problem
+
+Students need a useful next activity, not a random next question. The system must balance readiness, challenge, revision, and coverage.
+
+## Why this project matters
+
+It demonstrates personalization, ranking, product thinking, backend design, and EdTech-specific evaluation.
+
+## Dataset
+
+Synthetic student attempts, concept graph, question bank, difficulty labels, and mastery snapshots.
+
+## Features
+
+- Candidate generation by concept and goal
+- Mastery-aware scoring
+- Difficulty and diversity constraints
+- Recommendation explanations
+- Offline policy evaluation
+
+## Architecture
+
+Feature pipeline, recommendation service, PostgreSQL content store, Redis cache, and Next.js demo.
+
+## ML/AI methods
+
+Recommendation scoring, mastery estimation, sequence constraints, score prediction, and readiness modeling.
+
+## Backend design
+
+FastAPI endpoints serve recommendations, explanation labels, and policy-debug traces for each student state.
+
+## Frontend/demo design
+
+A compact dashboard showing student state, recommended item, reasoning, alternatives, and learning path preview.
+
+## Evaluation
+
+Coverage, readiness match, difficulty distribution, simulated mastery gain, and repeated-content avoidance.
+
+## Roadmap
+
+Contextual bandits, counterfactual policy evaluation, and experiment-ready instrumentation.

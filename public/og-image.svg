@@ -1,0 +1,8 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#080B12"/>
+  <rect x="80" y="80" width="1040" height="470" rx="8" fill="#111827" stroke="#1E293B"/>
+  <text x="120" y="210" fill="#38BDF8" font-family="Arial, sans-serif" font-size="28" font-weight="700">Senior Data Scientist / AI Engineer</text>
+  <text x="120" y="300" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="78" font-weight="700">Hitesh Vamshi</text>
+  <text x="120" y="375" fill="#94A3B8" font-family="Arial, sans-serif" font-size="34">AI systems for personalized learning</text>
+  <text x="120" y="455" fill="#A78BFA" font-family="Arial, sans-serif" font-size="26">Search · Knowledge Tracing · RAG · LLMs · Learning Analytics</text>
+</svg>

@@ -1,0 +1,54 @@
+---
+title: Search & Discovery for EdTech Content
+summary: Production search and ranking for helping students find the right educational content from messy, domain-specific queries.
+techniques: Query Understanding, Elasticsearch, Solr, Semantic Search, Bi-Encoder, Cross-Encoder
+stack: Python, PySpark, Elasticsearch, Solr, FastAPI
+---
+
+## One-line summary
+
+A search and discovery system for educational content that combines lexical retrieval, semantic matching, query understanding, ranking, reranking, and student-context signals.
+
+## Problem
+
+Students rarely search with clean taxonomy terms. They search with misspellings, partial concepts, exam phrases, question fragments, and intent-heavy queries such as practice, explanation, test, revision, or doubt solving. The system must map those queries to the right content type, concept, grade, exam, difficulty, and learning state.
+
+## Business/Product Context
+
+Search quality directly affects discovery, engagement, learning continuity, and trust. A poor result can break a student session, while a relevant result can move the student into practice, video learning, revision, or assessment.
+
+## My Role
+
+Owned AI/ML workflows across query understanding, entity detection, retrieval quality, ranking features, semantic matching, evaluation slices, and production collaboration with backend/search teams.
+
+## System Architecture
+
+The system follows a multi-stage retrieval pattern: query normalization, intent and entity detection, candidate generation from Elasticsearch/Solr, semantic recall using dense embeddings, feature enrichment, ranking, cross-encoder reranking for high-value surfaces, and result serving.
+
+## Data Used
+
+Inputs include search logs, content metadata, taxonomy mappings, concept graphs, engagement signals, click signals, solved content, exam/grade labels, and manually reviewed relevance sets.
+
+## ML/AI Approach
+
+The approach combines lexical matching, synonym expansion, entity detection, intent classification, bi-encoder retrieval, cross-encoder reranking, and query-level diagnostics. Evaluation focuses on relevance, zero-result reduction, content-type routing, and segment-level performance.
+
+## Engineering Implementation
+
+Pipelines prepare query and content features, index structured and unstructured fields, generate embeddings, and serve ranking features through APIs. The design keeps fast lexical retrieval in the critical path and reserves heavier semantic/reranking steps for cases where they improve relevance.
+
+## Challenges
+
+Key challenges include noisy student language, sparse labels, syllabus ambiguity, duplicate content, content freshness, latency constraints, and balancing explainability with neural ranking.
+
+## Impact
+
+The system improves the ability to route students to relevant learning material, reduces friction in content discovery, and gives product teams measurable search-quality levers.
+
+## What I Would Improve Today
+
+I would add stronger online evaluation, better query-intent observability, embedding drift monitoring, LLM-assisted relevance labeling, and a retrieval evaluation workbench for faster iteration.
+
+## Related Skills
+
+Search relevance, query understanding, entity detection, Elasticsearch, Solr, semantic search, ranking, reranking, NLP, FastAPI, PySpark, and learning-platform product sense.

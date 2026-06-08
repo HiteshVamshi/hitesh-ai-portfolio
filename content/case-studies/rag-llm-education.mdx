@@ -1,0 +1,54 @@
+---
+title: RAG + LLM Systems for Learning Content
+summary: Retrieval-grounded LLM workflows for educational doubt solving, content generation, tagging, and syllabus-aware assistance.
+techniques: RAG, Vector Search, LLMs, Fine-tuning, Prompting, Evaluation
+stack: Python, FastAPI, Vector Databases, PostgreSQL, LLM APIs
+---
+
+## One-line summary
+
+A domain-grounded LLM system for learning workflows where answers must be accurate, explainable, syllabus-aware, and connected to trusted educational content.
+
+## Problem
+
+General LLMs can answer confidently without grounding. In education, hallucinations are especially costly because they can mislead students and damage product trust.
+
+## Business/Product Context
+
+RAG and LLM workflows can accelerate doubt solving, content generation, smart tagging, explanation generation, and teacher/product operations when grounded and evaluated properly.
+
+## My Role
+
+Worked on retrieval design, prompt flows, content metadata, tagging workflows, evaluation methods, and AI system design for learning-content use cases.
+
+## System Architecture
+
+The system ingests educational content, chunks it by concept and learning unit, stores embeddings and metadata, retrieves relevant context, applies guardrails, generates responses, and logs answer quality for evaluation.
+
+## Data Used
+
+Data includes textbook-style content, explanations, solved examples, question banks, concept metadata, syllabus tags, grade/exam context, and feedback logs.
+
+## ML/AI Approach
+
+The approach combines vector retrieval, metadata filtering, prompt templates, context compression, answer grounding, smart tagging, and evaluation rubrics for faithfulness and pedagogical usefulness.
+
+## Engineering Implementation
+
+FastAPI services expose retrieval and answer-generation endpoints. Offline pipelines create embeddings, refresh indexes, and evaluate representative doubt/query sets.
+
+## Challenges
+
+Challenges include hallucination control, missing context, ambiguous student questions, age-appropriate explanations, latency, cost, and robust evaluation beyond generic answer quality.
+
+## Impact
+
+Grounded LLM workflows can make learning support more scalable while keeping answers connected to trusted learning assets.
+
+## What I Would Improve Today
+
+I would build a full evaluation harness with citation checks, teacher-review workflows, safety categories, prompt versioning, and retrieval observability.
+
+## Related Skills
+
+RAG, LLMs, vector databases, prompt engineering, fine-tuning, educational content generation, smart tagging, FastAPI, and evaluation design.

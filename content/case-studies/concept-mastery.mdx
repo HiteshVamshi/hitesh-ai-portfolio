@@ -1,0 +1,54 @@
+---
+title: Concept Mastery and Knowledge Tracing
+summary: Mastery modeling that turns student attempts into concept-level diagnostics, weak-area detection, and personalized learning signals.
+techniques: Knowledge Tracing, BKT, DKT, GKT, Mastery Modeling, Learning Graphs
+stack: Python, PySpark, Pandas, Scikit-learn, PyTorch
+---
+
+## One-line summary
+
+A concept mastery system that estimates what a student knows, where they are struggling, and which learning intervention should come next.
+
+## Problem
+
+Student performance is noisy. A correct answer may be a guess, an incorrect answer may be a careless mistake, and many concepts have sparse evidence. The challenge is to infer mastery in a way that is useful for both recommendations and explanations.
+
+## Business/Product Context
+
+Mastery signals power weak-area detection, adaptive practice, learning paths, revision planning, smart reports, and parent/teacher-facing analytics.
+
+## My Role
+
+Designed mastery signals, feature pipelines, knowledge tracing baselines, evaluation slices, and explainable outputs that could be consumed by product and recommendation systems.
+
+## System Architecture
+
+Attempt events are joined with question metadata, concept graphs, difficulty, time, correctness, hints, and historical performance. The pipeline updates concept-level states and exposes mastery estimates to recommendation, analytics, and reporting services.
+
+## Data Used
+
+The system uses student attempts, question metadata, concept mappings, difficulty tags, exam/grade context, time-on-task, correctness, historical attempts, and learning graph relationships.
+
+## ML/AI Approach
+
+The modeling strategy includes Bayesian Knowledge Tracing, deep knowledge tracing style sequence models, graph-aware mastery features, calibrated heuristics, and interpretable mastery thresholds for product usage.
+
+## Engineering Implementation
+
+Batch pipelines compute concept histories and aggregate features, while downstream services consume mastery snapshots for personalization. Care is taken to separate model confidence from student-facing explanations.
+
+## Challenges
+
+The hardest parts are sparse observations, noisy labels, concept leakage, changing content taxonomy, cold-start learners, and making model outputs actionable for students.
+
+## Impact
+
+Concept mastery creates a shared intelligence layer for adaptive learning, personalized practice, progress tracking, and learning analytics.
+
+## What I Would Improve Today
+
+I would add stronger calibration dashboards, causal evaluation for interventions, richer uncertainty estimates, and a student-simulator testbed for safe algorithm iteration.
+
+## Related Skills
+
+Knowledge tracing, BKT, DKT, GKT, concept graphs, PySpark, PyTorch, learning analytics, model evaluation, and EdTech product design.

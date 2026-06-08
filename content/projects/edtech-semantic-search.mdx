@@ -1,0 +1,48 @@
+---
+title: EdTech Semantic Search Engine
+summary: Hybrid search for educational content using lexical retrieval, dense retrieval, and reranking.
+---
+
+## Problem
+
+Students search with vague, misspelled, and concept-heavy queries. The project shows how a learning platform can retrieve useful videos, questions, explanations, and practice sets from messy input.
+
+## Why this project matters
+
+It demonstrates search relevance, NLP, ranking, and system design skills in a domain recruiters can understand quickly.
+
+## Dataset
+
+A synthetic EdTech catalog with questions, concepts, grades, exams, videos, explanations, and tagged practice items.
+
+## Features
+
+- Query normalization and autocomplete
+- Intent and entity detection
+- Hybrid Elasticsearch plus vector retrieval
+- Bi-encoder semantic recall and cross-encoder reranking
+- Relevance evaluation dashboard
+
+## Architecture
+
+Next.js frontend, FastAPI search API, Elasticsearch lexical index, vector database for embeddings, reranker service, and analytics tables.
+
+## ML/AI methods
+
+Intent classification, entity extraction, dense embeddings, semantic retrieval, ranking features, and reranking.
+
+## Backend design
+
+FastAPI endpoints handle search, suggestions, debug traces, and evaluation sets. Indexing jobs prepare metadata and embeddings.
+
+## Frontend/demo design
+
+A search workbench with query input, result explanations, ranking debug signals, and relevance comparison views.
+
+## Evaluation
+
+Precision@k, recall@k, zero-result rate, MRR, click-through proxy metrics, and qualitative review sets.
+
+## Roadmap
+
+LLM-assisted query rewrites, active-learning relevance labels, online experiment simulation, and richer search observability.

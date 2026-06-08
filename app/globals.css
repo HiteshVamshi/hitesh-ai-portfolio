@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #080b12;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #080b12;
+  color: #f8fafc;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.35);
+  color: #f8fafc;
+}
+
+a {
+  color: inherit;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.prose-portfolio {
+  color: #cbd5e1;
+}
+
+.prose-portfolio h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
+  color: #f8fafc;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.prose-portfolio p {
+  margin-bottom: 0.95rem;
+  line-height: 1.75;
+}
+
+.prose-portfolio ul {
+  margin: 1rem 0 1.5rem;
+  padding-left: 1.15rem;
+}
+
+.prose-portfolio li {
+  margin-bottom: 0.6rem;
+  line-height: 1.7;
+}

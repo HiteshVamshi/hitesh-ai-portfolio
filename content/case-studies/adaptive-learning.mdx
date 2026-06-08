@@ -1,0 +1,54 @@
+---
+title: Adaptive Learning and Personalized Paths
+summary: A personalization layer for sequencing content, practice, and tests based on mastery, goals, difficulty, and learning context.
+techniques: Personalization, Recommendation Systems, Adaptive Practice, Sequencing, Score Prediction
+stack: Python, PySpark, FastAPI, PostgreSQL, Redis
+---
+
+## One-line summary
+
+An adaptive learning workflow that recommends the next useful action for a student using mastery, goal, difficulty, and engagement signals.
+
+## Problem
+
+Students need different next steps. One student needs easier practice, another needs remediation, another needs exam-level tests, and another needs revision. A static learning path cannot respond to these states.
+
+## Business/Product Context
+
+Personalization improves learning continuity, product engagement, practice completion, and student confidence by reducing the burden of deciding what to do next.
+
+## My Role
+
+Contributed to modeling signals, sequencing logic, feature pipelines, evaluation criteria, and production implementation patterns for adaptive learning experiences.
+
+## System Architecture
+
+The system combines mastery estimates, content metadata, prerequisites, difficulty, student goals, recent attempts, and engagement constraints. Candidate activities are generated, filtered, scored, diversified, and served through product APIs.
+
+## Data Used
+
+Inputs include attempts, concept mastery, content taxonomy, difficulty tags, exam goals, historical engagement, test outcomes, score prediction, and rank prediction features.
+
+## ML/AI Approach
+
+The approach uses recommendation features, mastery-aware scoring, sequencing constraints, exploration/exploitation rules, and predictive models for likely benefit and readiness.
+
+## Engineering Implementation
+
+Feature pipelines compute learner states and content readiness. Backend services expose recommended next actions and explainability labels such as revise, strengthen, challenge, or continue.
+
+## Challenges
+
+Adaptive systems must avoid overfitting to short-term engagement, repeating similar content, recommending content outside readiness, and hiding the reason behind recommendations.
+
+## Impact
+
+The personalization layer turns isolated attempts into coherent learning journeys and gives students clearer next steps across practice, revision, and assessment.
+
+## What I Would Improve Today
+
+I would add counterfactual evaluation, stronger experimentation support, policy simulation, and fairness checks across different student proficiency bands.
+
+## Related Skills
+
+Recommendation systems, adaptive practice, mastery modeling, score prediction, rank prediction, FastAPI, Redis, PostgreSQL, and EdTech user experience.
